@@ -1,3 +1,0 @@
-Funcionales:
-
-No Funcionales:
