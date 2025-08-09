@@ -1,1 +1,0 @@
-Historias de usuario para un MVP
