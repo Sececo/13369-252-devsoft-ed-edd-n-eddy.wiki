@@ -1,5 +1,5 @@
-- [DESCRIPCION GENRAL](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Descripci%C3%B3n-general)
-- [REQUISIOS FUNCIONALES Y NO FUNCIONALES](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Requisitos-funcionales,-no-funcionales)
+- [DESCRIPCION GENERAL](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Descripci%C3%B3n-general)
+- [REQUISITOS FUNCIONALES Y NO FUNCIONALES](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Requisitos-funcionales,-no-funcionales)
 - [HISTORIAS DE USUARIO PARA MVP](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Historias-de-usuario-para-un-MVP)
 - [ACTORES O TIPOS DE USUARIO](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Actores-o-tipos-de-usuario)
 - [SISTEMAS EXTERNOS INVOLUCRADOS](https://github.com/Sececo/13369-252-devsoft-ed-edd-n-eddy/wiki/Sistemas-Externos-Involucrados)
