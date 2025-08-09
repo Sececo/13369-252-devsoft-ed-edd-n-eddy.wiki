@@ -35,16 +35,15 @@
 ---
 
 ## 🔄 **Flujo General**
-```mermaid
-sequenceDiagram
-    participant Cliente
-    participant Sistema
-    participant Restaurante
-    participant Repartidor
 
-    Cliente->>Sistema: Inicia sesión / Registro
-    Cliente->>Sistema: Selecciona platillos y confirma pedido
-    Sistema->>Restaurante: Envía orden
-    Restaurante->>Repartidor: Entrega pedido preparado
-    Repartidor->>Cliente: Entrega física del pedido
-    Cliente->>Sistema: Califica servicio
+```mermaid
+flowchart TD
+    A[🔑 Cliente inicia sesión o se registra] --> B[📜 Explora menú y selecciona platillos]
+    B --> C[🛒 Confirma pedido en el sistema]
+    C --> D[📤 Sistema envía orden al restaurante]
+    D --> E[👨‍🍳 Restaurante prepara el pedido]
+    E --> F[📦 Pedido listo para entrega]
+    F --> G[🛵 Repartidor recoge pedido en el restaurante]
+    G --> H[📍 Repartidor entrega pedido al cliente]
+    H --> I[⭐ Cliente califica el servicio en la app]
+
