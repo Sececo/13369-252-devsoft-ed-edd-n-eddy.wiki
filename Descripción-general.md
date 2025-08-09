@@ -8,5 +8,5 @@ La aplicación permite:
 - **Restaurantes:** recibir pedidos, aceptarlos o rechazarlos, y gestionar la cocina.
 - **Repartidores:** recibir asignaciones, recoger los pedidos y entregarlos al cliente final.
 
-**Diferenciador clave:** workflow colaborativo + repositorio Git con Wiki por cada entregable + características innovadoras (p. ej. ruteo híbrido con Machine Learning, *live kitchen view*, modo ecológico, pagos por suscripción y entregas con drones).
+**Diferenciador clave:** Pagos por suscripción y entregas con drones.
 
