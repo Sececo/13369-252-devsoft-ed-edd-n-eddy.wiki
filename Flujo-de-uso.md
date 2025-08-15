@@ -36,15 +36,37 @@
 
 ## 🔄 **Flujo General**
 ```mermaid
-sequenceDiagram
-    participant Cliente
-    participant Sistema
-    participant Restaurante
-    participant Repartidor
+flowchart TD
+    %% Cliente
+    A1[Cliente inicia sesión o se registra]
+    A2[Explora menú y selecciona platillos]
+    A3[Confirma pedido y método de pago]
+    
+    %% Sistema
+    B1[Sistema confirma pedido]
+    B2[Sistema envía orden al restaurante]
+    B3[Sistema notifica estados al cliente]
 
-    Cliente->>Sistema: Inicia sesión / Registro
-    Cliente->>Sistema: Selecciona platillos y confirma pedido
-    Sistema->>Restaurante: Envía orden
-    Restaurante->>Repartidor: Entrega pedido preparado
-    Repartidor->>Cliente: Entrega física del pedido
-    Cliente->>Sistema: Califica servicio
+    %% Restaurante
+    C1[Restaurante recibe orden]
+    C2[Prepara el pedido]
+    C3[Entrega pedido al repartidor]
+
+    %% Repartidor
+    D1[Repartidor acepta pedido]
+    D2[Repartidor marca 'En camino']
+    D3[Entrega pedido al cliente]
+    D4[Marca pedido como entregado]
+
+    %% Cierre
+    E1[Sistema confirma entrega]
+    E2[Cliente califica servicio]
+
+    %% Conexiones
+    A1 --> A2 --> A3 --> B1 --> B2 --> C1
+    C1 --> C2 --> C3 --> D1
+    D1 --> D2 --> D3 --> D4 --> E1 --> E2
+    B1 --> B3
+    C2 --> B3
+    D2 --> B3
+    D4 --> B3
